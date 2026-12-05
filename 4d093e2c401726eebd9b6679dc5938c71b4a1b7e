@@ -1,0 +1,20 @@
+version 1
+commit 4d093e2c401726eebd9b6679dc5938c71b4a1b7e
+capture observed git/2.56.0.agit.3
+actor adec16d7-96c4-4444-92f4-12b995d5224f ai model=claude-opus-5-5 tool=claude-code session=adec16d7-96c4-4444-92f4-12b995d5224f source=observed
+file src/providers/demosmith/actions.ts
++ 1-497 AI adec16d7-96c4-4444-92f4-12b995d5224f e75fc66ddfa19bf2caf9fa542fe485d91e5d15ea
+file src/providers/demosmith/definition.ts
++ 1-31 AI adec16d7-96c4-4444-92f4-12b995d5224f 94bfa1523a275c5a5c046eb1f87c41fdd5240191
+file src/providers/demosmith/executors.test.ts
++ 1-136 AI adec16d7-96c4-4444-92f4-12b995d5224f 03c55c77c8f73bd6262f8acb2b3fcd36715d2413
+file src/providers/demosmith/executors.ts
++ 1-339 AI adec16d7-96c4-4444-92f4-12b995d5224f 6ef1bb28fb97c029f6551d0fbc03e27060dbf59f
+file src/providers/demosmith/trigger-on-demo-event.definition.ts
++ 1-48 AI adec16d7-96c4-4444-92f4-12b995d5224f 2117670747e294fb21e6fc8499944c0c6b7a33e2
+file src/providers/demosmith/trigger-on-demo-event.test.ts
++ 1-152 AI adec16d7-96c4-4444-92f4-12b995d5224f dbc387b6bc58156906892f600d409fd141414e99
+file src/providers/demosmith/trigger-on-demo-event.ts
++ 1-168 AI adec16d7-96c4-4444-92f4-12b995d5224f 71cbad5078de514e97ed40f2fdef8eb698444553
+file src/providers/demosmith/trigger-permissions.ts
++ 1-12 AI adec16d7-96c4-4444-92f4-12b995d5224f c36d8925eb276f0f3327a281aa28aaa22ee9ccea
