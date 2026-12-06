@@ -1,0 +1,11 @@
+version 1
+commit 6f9a110a56467fa02501495bf465efd5e8449fed
+capture observed git/2.56.0.agit.3
+actor 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 ai model=claude-fable-5-2 tool=claude-code session=3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 source=observed
+file docs/runtime-api.md
++ 503-505 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 cfcc435d5a56dbf2319246c10457610265f9b056
+- 503-504 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 7e24e079767eff246da93d511a0855cd6297b760
+file src/server/actions/run-log-summary.test.ts
++ 305-313 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 2f0cfb136c729dddfc17e563f3bda26f080a28c6
+file src/server/actions/run-log-summary.ts
++ 44 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 8feaabab7b8158779cbc0ac3c1735f8cb9d19b7c
