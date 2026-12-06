@@ -1,0 +1,41 @@
+version 1
+commit dd073abf2d7cebdddb371cc7084dea9d1a08a896
+capture observed git/2.56.0.agit.3
+actor 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 ai model=claude-fable-5-2 tool=claude-code session=3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 source=observed
+file docs/runtime-api.md
++ 503-504 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 7e24e079767eff246da93d511a0855cd6297b760
+- 503-504 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 c6a5985edcc9d8fc50c499ebb900db6a1b33819d
+file src/server/actions/action-runner.ts
++ 110-111 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 1382c5801877b004b2eb142d30245ea0c0ec2707
+- 224 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 251c748f9127b5887dbd7493a0cc7cc0115ae681
+file src/server/actions/run-log-summary.test.ts
++ 282-304 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 78d349010fd626e881ff1381f1338fc3cfcf7d45
+file src/server/actions/run-log-summary.ts
++ 41 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 7194ff64a31e9b8e0aa2692eb92d9da985c6e5e2
++ 43 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 eea565dc5adcc935ed0a58306d8675fac7b996d9
++ 72 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 a1e0045d96b2c7e4d4d0829f8e99fa83d66f291e
++ 104-105 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 e9f9e19c8ce28306587fec4c9b02b4f4c3444596
++ 118 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 dfca654a205a305bfb9471f462f5218a470e1651
++ 121 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 7ef8ffac8af15a5b7fe74cc5211e03ea11043693
++ 131-136 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 cc1f4794d09364c2f17d3ddd7ee1717f23d57622
++ 225-229 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 847f7da6ece21548cf4b11d129cf4336f3cd3e00
++ 235 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 73e26d49594054b807395fdb81c38960bd5695d5
++ 275-279 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 c27ab8b1c7401dada56ce2ee76d29c75f61b2197
++ 281-282 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 51fbbfc4171c8aab79545fb1ec15b7062b07c5d7
++ 284 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 905889123c4d112b848bc1b98dd43dd769418d9a
++ 288 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 64a984d4ae3c873471b3220c4744103a011589c5
++ 291-293 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 09f357dec9f4bae59b24fdf06de663fceab31311
++ 296 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 fff3a2dec7b08c4f6836f4bbfc452b626d622c6d
+- 41 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 469f432a632d0468fd884319a53ca05d11941aa8
+- 43 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 84fb1165f43cd8de91fe808858ea77781dd4857e
+- 103 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 ab4161f6498a8ebd99af0c08baba1ba547c477a7
+- 116 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 7565f8bca0d0c1108a6a73d6a6ecd6f52ab7001a
+- 119-122 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 234c44f8fc142f9a117e835cccae23d31eb4da13
+- 132 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 e004257694711ed5f98797776f4d46c139ed7267
+- 221 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 f2ed3ac80afbc02be593efb64a39be648b2fb595
+- 227 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 d7bb94b0c99008419760941a47b8e377e26a79b0
+- 267-268 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 00cdb9196bf06a84354e2de126c2f67d83d4d505
+- 270 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 0f802c7dae9d5164542f09acdffd987d32d6fb1f
+- 277-279 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 dfb14782ce92823f151dedc6d1a50e88c9d6cc36
+file src/server/connect-server.test.ts
++ 3351-3381 AI 3dc4cfd8-43ae-4a1d-bce1-de7fe816a919 cb3289b139ab4cee7f9689645d8a6b3aea3fa67d
