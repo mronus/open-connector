@@ -1,0 +1,38 @@
+version 1
+commit 0263165dac344d42b29349706c1a630c24f38fa9
+capture observed git/2.56.0.agit.3
+actor human human ident=M. Abdullah Onus <mronus@gmail.com>
+actor dfc8b4a8-c55d-4208-b954-724be3f21649 ai model=claude-opus-5-5 tool=claude-code session=dfc8b4a8-c55d-4208-b954-724be3f21649 source=observed
+file docs/configuration.md
++ 369-373 HUMAN human 1efb16ec633a5ddccdcf63c976d923d7b8e043a8
+file src/providers/argocd/actions.ts
++ 103 HUMAN human dee1d5f5baa2eec3e2011ca86fe0e5b27a880811
++ 105 HUMAN human 49451b8c4badc96c1eb48ecdd677ead77fef3036
+- 103 HUMAN human bace29dd6f6ad73007e5b664f408301bad25bbba
+- 105 HUMAN human 3329c14cf66ca35c95630e73cf87b419c653af33
+file src/providers/argocd/definition.ts
++ 4-5 HUMAN human 419861305bfe3f47a8b6b4b917061657dcb983d4
++ 13 HUMAN human 19c74777d201df7c041dce43971f51c8aea9dc75
++ 49-50 HUMAN human 65dda80064658d64d1b29aa87a5a1e025a80c529
+- 11 HUMAN human 8745305fea95f3a8ba471102d3b5a1fc3853a57d
+file src/providers/argocd/executors.ts
++ 8 HUMAN human 926e1bbc49e53d29d193b6c17052ac10903d5c9a
++ 24 HUMAN human b0fc2663607b5b294dbcca4b0ad66c69b4bfbcf9
++ 62-63 HUMAN human 4763edac32f451c7bddf62e4079f696b22e8241e
+file src/providers/argocd/runtime-responses.ts
++ 217-218 HUMAN human 9e5b823688b23b29ad53b5c7f9adb279dabe7bba
+- 217 HUMAN human fbdd30b5358b3185ab806395dcacef3b24140ae8
+file src/providers/argocd/runtime.ts
++ 321-325 HUMAN human c0bfcdc0d15b1b22d60fc095648b557a8fcb8807
+- 321 HUMAN human bd2b67d7e508af6384fd1ce37763a8b5ea19d0eb
+file src/providers/argocd/trigger-on-application-event.definition.ts
++ 1-63 HUMAN human 6b7fa958c7d765900d68186bb294bc37e21db53a
+file src/providers/argocd/trigger-on-application-event.test.ts
++ 1-273 AI dfc8b4a8-c55d-4208-b954-724be3f21649 3c30ee76b2f2d0127ca9258b3cb58b44986d3be0
+file src/providers/argocd/trigger-on-application-event.ts
++ 1-91 HUMAN human 296fd4747b2f51253262005158f0f833262b557d
++ 92 MIXED human,dfc8b4a8-c55d-4208-b954-724be3f21649 bf4b00e3bb359da0c850c7e8fa1fd9bf52a1df17
++ 93 AI dfc8b4a8-c55d-4208-b954-724be3f21649 f78e9c443cac2320b39261d38be8072ddc861e44
++ 94-205 HUMAN human c4443e25a45c51e8d382c2d814035eebeadd5dd9
+file src/providers/argocd/trigger-permissions.ts
++ 1-12 HUMAN human 389a15b074a532400ae7f1e805698358452a1768
