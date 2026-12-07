@@ -1,0 +1,21 @@
+version 1
+commit 9d80ad761ab61eefbe7f816150e12a879860f45e
+capture observed git/2.56.0.agit.3
+actor 574ae568-4d25-456a-a862-b17cab1260da ai model=claude-opus-5-5 tool=claude-code session=574ae568-4d25-456a-a862-b17cab1260da source=observed
+file src/providers/bitbucket_data_center/definition.ts
++ 4-5 AI 574ae568-4d25-456a-a862-b17cab1260da 42c725e8513d5ddecca3875890b964b0c842c86f
++ 12-13 AI 574ae568-4d25-456a-a862-b17cab1260da 65dda80064658d64d1b29aa87a5a1e025a80c529
++ 16 AI 574ae568-4d25-456a-a862-b17cab1260da ac2d85d68fe5db0d5fdb4ce9408d210400d8563f
+- 12 AI 574ae568-4d25-456a-a862-b17cab1260da 1bb86d5099fb78849f21881716ffa91822a31d2d
+file src/providers/bitbucket_data_center/executors.ts
++ 2 AI 574ae568-4d25-456a-a862-b17cab1260da 3c37a555da4d356e9506e64f06eaac242ccae2ef
++ 12 AI 574ae568-4d25-456a-a862-b17cab1260da 7fe31af9382fb9182a6943c7298544bc1ddc12c1
++ 48-49 AI 574ae568-4d25-456a-a862-b17cab1260da b9cc09e9b3bc6ff540bf2812f0b37549f987d029
+file src/providers/bitbucket_data_center/trigger-on-repo-event.definition.ts
++ 1-57 AI 574ae568-4d25-456a-a862-b17cab1260da e8e9ac35ad2d75c6700b76d407289ebd94245f55
+file src/providers/bitbucket_data_center/trigger-on-repo-event.test.ts
++ 1-189 AI 574ae568-4d25-456a-a862-b17cab1260da a5ab30b2121599a006792386fa482f1bedef26e7
+file src/providers/bitbucket_data_center/trigger-on-repo-event.ts
++ 1-106 AI 574ae568-4d25-456a-a862-b17cab1260da fa8c19a4b81efb042c17c03cae7942cc6ff8a349
+file src/providers/bitbucket_data_center/trigger-permissions.ts
++ 1-12 AI 574ae568-4d25-456a-a862-b17cab1260da 1b4a7c9dacab8e214bec41896021e6abcf395edb
