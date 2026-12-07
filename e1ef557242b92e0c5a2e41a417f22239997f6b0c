@@ -1,0 +1,16 @@
+version 1
+commit e1ef557242b92e0c5a2e41a417f22239997f6b0c
+capture observed git/2.56.0.agit.3
+actor 574ae568-4d25-456a-a862-b17cab1260da ai model=claude-opus-5-5 tool=claude-code session=574ae568-4d25-456a-a862-b17cab1260da source=observed
+file src/providers/bitbucket_data_center/actions.ts
++ 1-811 AI 574ae568-4d25-456a-a862-b17cab1260da 08d7a95a44c5584fd0d565e589309fcd5934ebeb
+file src/providers/bitbucket_data_center/client.ts
++ 1-151 AI 574ae568-4d25-456a-a862-b17cab1260da 29a28b0a3699fe4fff07854f6f6d42e52fc1d81d
+file src/providers/bitbucket_data_center/definition.ts
++ 1-48 AI 574ae568-4d25-456a-a862-b17cab1260da 8a361067329bb0c2a392853225ded575a9dc71be
+file src/providers/bitbucket_data_center/executors.test.ts
++ 1-348 AI 574ae568-4d25-456a-a862-b17cab1260da b464c907fc4c93f5b54b6beb8abfce816933df94
+file src/providers/bitbucket_data_center/executors.ts
++ 1-45 AI 574ae568-4d25-456a-a862-b17cab1260da b692bcdcfb4d161e7824b365930d63f261f3ba1a
+file src/providers/bitbucket_data_center/runtime.ts
++ 1-473 AI 574ae568-4d25-456a-a862-b17cab1260da f69ed4565617335588f875ef7793c480335c6abf
