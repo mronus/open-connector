@@ -8,15 +8,24 @@ import { triggerPermissions } from "./trigger-permissions.ts";
 const service = "slack";
 const slackAuthorizationOptions: OAuthAuthorizationOption[] = [
   {
+    id: "search:read",
+    label: "Search messages (legacy)",
+    description:
+      "Enables search_messages for self-managed internal Slack apps. This legacy scope is restricted for Marketplace apps; Real-time Search scopes enable search_context instead.",
+    risk: "sensitive",
+  },
+  {
     id: "search:read.public",
     label: "Search public channels",
-    description: "Available to internal apps and apps listed in the Slack Marketplace.",
+    description:
+      "Enables search_context in public channels for internal apps and apps listed in the Slack Marketplace.",
     risk: "sensitive",
   },
   {
     id: "search:read.private",
     label: "Search private channels",
-    description: "Search messages in private channels you can access. Requires your consent in Slack.",
+    description:
+      "Extends search_context to private channels you can access. Requires search:read.public and your consent in Slack.",
     risk: "sensitive",
   },
 ];
@@ -28,7 +37,7 @@ export const provider: ProviderDefinition = {
   service,
   displayName: "Slack",
   description:
-    "Slack as the person who connects it: reads and searches what they can see and posts in their name. For messages sent by an app or bot, use Slack Bot.",
+    "Slack as the signed-in user: reads, searches and posts as them. A pasted bot token acts as that bot and cannot search. For bot posts and events, use Slack Bot.",
   categories: ["Communication", "Productivity"],
   authTypes: ["oauth2", "api_key"],
   auth: [
